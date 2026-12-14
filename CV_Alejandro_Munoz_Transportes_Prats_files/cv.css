@@ -1,0 +1,16 @@
+@page{size:A4;margin:0}
+:root{--ink:#172033;--muted:#5e6878;--line:#dfe3e8;--accent:#203a61;--soft:#f4f6f8}
+*{box-sizing:border-box}body{margin:0;background:#e9edf2;color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:10.2pt;line-height:1.42}
+.page{width:210mm;min-height:297mm;margin:12mm auto;background:#fff;padding:15mm 16mm 13mm;box-shadow:0 4px 20px rgba(0,0,0,.1)}
+.header{display:grid;grid-template-columns:1fr 38mm;gap:12mm;align-items:center;padding-bottom:7mm;border-bottom:2px solid var(--accent)}
+.name{font-size:25pt;letter-spacing:.4px;font-weight:800;margin:0 0 2mm}.role{color:var(--accent);font-size:12pt;font-weight:700;margin-bottom:4mm}
+.contact{color:var(--muted);font-size:9pt;line-height:1.65}.photo{width:38mm;height:50mm;object-fit:cover;border-radius:2mm;display:block}
+.grid{display:grid;grid-template-columns:1.62fr .78fr;gap:10mm;margin-top:7mm}
+h2{font-size:10.5pt;letter-spacing:1.1px;text-transform:uppercase;color:var(--accent);margin:0 0 3mm;padding-bottom:1.5mm;border-bottom:1px solid var(--line)}
+.profile{font-size:10.2pt;margin:0 0 6mm}.job{margin-bottom:5mm}.job-head{display:flex;justify-content:space-between;gap:5mm;align-items:baseline}
+.job-title{font-weight:800;font-size:10.5pt}.date{font-size:8.7pt;color:var(--muted);white-space:nowrap}.company{font-weight:700;color:#34415a;margin:1mm 0 1.5mm}
+ul{margin:1.5mm 0 0 4.5mm;padding:0}li{margin:0 0 1.1mm}.side-block{margin-bottom:6mm}.tags{display:flex;flex-wrap:wrap;gap:1.5mm}
+.tag{background:var(--soft);border:1px solid #e2e6eb;border-radius:1.5mm;padding:1.3mm 2mm;font-size:8.7pt}
+.small{font-size:9pt;color:var(--muted)}.edu{margin-bottom:4mm}.edu strong{display:block}
+.footer{margin-top:5mm;padding-top:3mm;border-top:1px solid var(--line);color:var(--muted);font-size:8pt}
+@media print{body{background:#fff}.page{margin:0;box-shadow:none}}
